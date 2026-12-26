@@ -77,7 +77,11 @@ const ES=`인사·기본
 계산서 주세요|A conta, por favor|아 꼰따, 뿌르 파보르
 화장실이 어디예요?|Onde é a casa de banho?|온드 에 아 까자 드 바뉴?
 도와주세요|Ajude-me, por favor|아주드 므, 뿌르 파보르`;
-function say(t,l){const u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}
+window.speechSynthesis?.getVoices();
+function say(t,l){const b=window.event?.target,all=window.speechSynthesis?.getVoices()||[],norm=v=>v.lang.replace('_','-').toLowerCase();
+const v=all.find(v=>norm(v)==l.toLowerCase())||all.find(v=>norm(v).startsWith(l.slice(0,2)));
+if(!window.speechSynthesis||all.length&&!v){if(b)b.textContent='음성 없음';return}
+const u=new SpeechSynthesisUtterance(t);u.lang=l;if(v)u.voice=v;u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}
 const phrases=(s,l)=>s.split('\n').map(r=>{const[k,f,p]=r.split('|');return f?`<div class="box row"><div class="g"><small>${k}</small><br><b>${f}</b><br>${p}</div><button aria-label="듣기" onclick="say('${f}','${l}')">🔊</button></div>`:`<h2>${k}</h2>`}).join('');
 let S={plan:BASE.map(a=>a.map(n=>({n}))),stay:{},flight:'2/24 13:00 KE921 (출국)\n2/27 09:00 기차 리스본→포르투\n3/1 07:10 라이언에어 포르투→세비야\n3/4 08:55 부엘링 세비야→바르셀로나\n3/7 20:40 KE916 (귀국)',budget:{...CATS},rate:1700,rateAt:'',ex:[],people:'나',check:{},memo:{},pics:{},wx:{},contacts:''};
 let view='home',day=0,canSave=true,db,msg='';
