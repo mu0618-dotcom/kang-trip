@@ -31,7 +31,54 @@ const GEO={리스본:[38.72,-9.14],포르투:[41.15,-8.61],세비야:[37.39,-5.9
 const REC={리스본:[['벨렝 탑','강변의 16세기 요새 탑'],['제로니무스 수도원','마누엘 양식 대표 건축'],['알파마 지구','골목과 전망대, 파두'],['타임아웃 마켓','여러 음식을 한곳에서']],포르투:[['히베이라 지구','도루 강변 구시가지'],['동 루이스 1세 다리','위층에서 보는 강 전망'],['렐루 서점','장식 계단으로 유명'],['상 벤투 역','아줄레주 타일 벽화']],세비야:[['세비야 대성당','히랄다 탑 포함'],['알카사르','무데하르 양식 왕궁과 정원'],['스페인 광장','타일 벤치와 운하'],['트리아나 시장','강 건너 현지 시장']],바르셀로나:[['사그라다 파밀리아','가우디의 성당'],['구엘 공원','타일 장식과 시내 전망'],['보케리아 시장','람블라스 거리의 시장'],['고딕 지구','중세 골목 산책']]};
 const CATS={항공권:1500000,숙박:1000000,교통비:600000,식비:700000,'관광·입장료':400000,기타:300000};
 const CHECK=['여권','비자·입국요건 확인','여행자 보험','유심·eSIM','환전','수하물 규정','충전기·어댑터','상비약'];
-const TALK=[['안녕하세요','Olá','Hola'],['감사합니다','Obrigado / Obrigada','Gracias'],['얼마예요?','Quanto custa?','¿Cuánto cuesta?'],['메뉴 주세요','O menu, por favor','La carta, por favor'],['계산서 주세요','A conta, por favor','La cuenta, por favor'],['체크인할게요','Queria fazer o check-in','Quiero hacer el check-in'],['짐을 맡길 수 있나요?','Posso deixar as malas?','¿Puedo dejar las maletas?'],['역이 어디예요?','Onde é a estação?','¿Dónde está la estación?'],['화장실이 어디예요?','Onde é a casa de banho?','¿Dónde está el baño?'],['도와주세요','Ajude-me, por favor','Ayúdeme, por favor']];
+const ES=`인사·기본
+안녕하세요|Hola|올라
+좋은 아침입니다|Buenos días|부에노스 디아스
+감사합니다|Gracias|그라시아스
+실례합니다|Perdón|뻬르돈
+부탁합니다|Por favor|뽀르 파보르
+네 / 아니요|Sí / No|씨 / 노
+스페인어를 못해요|No hablo español|노 아블로 에스빠뇰
+영어 하세요?|¿Habla inglés?|아블라 잉글레스?
+식당·카페
+두 명이에요|Somos dos|쏘모스 도스
+메뉴판 주세요|La carta, por favor|라 까르따, 뽀르 파보르
+추천해 주세요|¿Qué me recomienda?|께 메 레꼬미엔다?
+이걸로 주세요|Esto, por favor|에스또, 뽀르 파보르
+물 주세요|Agua, por favor|아구아, 뽀르 파보르
+덜 짜게 해 주세요|Con poca sal, por favor|꼰 뽀까 쌀, 뽀르 파보르
+맛있어요|Está muy rico|에스따 무이 리꼬
+계산서 주세요|La cuenta, por favor|라 꾸엔따, 뽀르 파보르
+카드 되나요?|¿Puedo pagar con tarjeta?|뿌에도 빠가르 꼰 따르헤따?
+호텔
+예약했어요|Tengo una reserva|뗑고 우나 레세르바
+체크인할게요|Quiero hacer el check-in|끼에로 아세르 엘 체끼인
+짐을 맡길 수 있나요?|¿Puedo dejar las maletas?|뿌에도 데하르 라스 말레따스?
+와이파이 비밀번호가 뭐예요?|¿Cuál es la clave del wifi?|꾸알 에스 라 끌라베 델 위피?
+교통·길찾기
+역이 어디예요?|¿Dónde está la estación?|돈데 에스따 라 에스따시온?
+화장실이 어디예요?|¿Dónde está el baño?|돈데 에스따 엘 바뇨?
+여기로 가 주세요|A esta dirección, por favor|아 에스따 디렉시온, 뽀르 파보르
+표 두 장 주세요|Dos billetes, por favor|도스 비예떼스, 뽀르 파보르
+이 기차가 맞나요?|¿Es este el tren?|에스 에스떼 엘 뜨렌?
+쇼핑
+얼마예요?|¿Cuánto cuesta?|꾸안또 꾸에스따?
+그냥 둘러볼게요|Solo estoy mirando|쏠로 에스또이 미란도
+입어 봐도 되나요?|¿Puedo probármelo?|뿌에도 쁘로바르멜로?
+봉투 주세요|Una bolsa, por favor|우나 볼사, 뽀르 파보르
+긴급
+도와주세요|¡Ayuda!|아유다!
+경찰을 불러 주세요|Llame a la policía|야메 아 라 뽈리시아
+여권을 잃어버렸어요|He perdido mi pasaporte|에 뻬르디도 미 빠사뽀르떼
+병원에 가야 해요|Necesito ir al hospital|네세시또 이르 알 오스삐딸`,PT=`안녕하세요|Olá|올라
+감사합니다 (남 / 여)|Obrigado / Obrigada|오브리가두 / 오브리가다
+부탁합니다|Por favor|뿌르 파보르
+얼마예요?|Quanto custa?|꽌투 꾸슈타?
+계산서 주세요|A conta, por favor|아 꼰따, 뿌르 파보르
+화장실이 어디예요?|Onde é a casa de banho?|온드 에 아 까자 드 바뉴?
+도와주세요|Ajude-me, por favor|아주드 므, 뿌르 파보르`;
+function say(t,l){const u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}
+const phrases=(s,l)=>s.split('\n').map(r=>{const[k,f,p]=r.split('|');return f?`<div class="box row"><div class="g"><small>${k}</small><br><b>${f}</b><br>${p}</div><button aria-label="듣기" onclick="say('${f}','${l}')">🔊</button></div>`:`<h2>${k}</h2>`}).join('');
 let S={plan:BASE.map(a=>a.map(n=>({n}))),stay:{},flight:'2/24 13:00 KE921 (출국)\n2/27 09:00 기차 리스본→포르투\n3/1 07:10 라이언에어 포르투→세비야\n3/4 08:55 부엘링 세비야→바르셀로나\n3/7 20:40 KE916 (귀국)',budget:{...CATS},rate:1700,rateAt:'',ex:[],people:'나',check:{},memo:{},pics:{},wx:{},contacts:''};
 let view='home',day=0,canSave=true,db,msg='';
 const req=r=>new Promise((y,n)=>{r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)});
@@ -67,7 +114,7 @@ return`<div class="box"><b>포르투갈·스페인, 11박 13일</b><br>리스본
 <div class="box">지출 ${won(spent())} / ${won(total())} (${total()?Math.round(spent()/total()*100):0}%)<progress max="${total()||1}" value="${spent()}"></progress></div>
 <div class="box"><b>${i<0?'첫날':'오늘'} 일정, ${CITY[d]}</b>${S.plan[d].map(x=>`<div>${esc(x.time)} ${esc(x.n)}</div>`).join('')}<small>숙소: ${esc(S.stay[CITY[d]]||'미입력')}</small></div>
 <div class="box"><b>${CITY[d]} 날씨</b>${(S.wx[CITY[d]]?.list||[]).slice(0,1).map(w=>`<div>${w[0]} ${w[1]} ${w[2]}°/${w[3]}°</div>`).join('')}<br><small>1€ = ${won(S.rate)}</small></div>
-<div class="tiles">${[['plan','일정'],['money','경비'],['map','지도'],['book','항공·숙소'],['talk','번역'],['info','현지 정보'],['memo','메모·사진'],['prep','준비·오프라인']].map(x=>`<button onclick="go('${x[0]}')">${x[1]}</button>`).join('')}</div>`},
+<div class="tiles">${[['plan','일정'],['money','경비'],['map','지도'],['book','항공·숙소'],['talk','회화'],['info','현지 정보'],['memo','메모·사진'],['prep','준비·오프라인']].map(x=>`<button onclick="go('${x[0]}')">${x[1]}</button>`).join('')}</div>`},
 plan(){const a=S.plan[day],c=CITY[day];return days()+a.map((x,j)=>{const r=`S.plan[${day}][${j}]`,f=(k,l,type)=>inp(l,x[k]||'',`set(${r},'${k}',this.value)`,type);return`<div class="box"><div class="row"><input type="checkbox" aria-label="방문 완료" ${x.done?'checked':''} onchange="set(${r},'done',this.checked)"><b class="g">${esc(x.time)} ${esc(x.n)}</b><button onclick="move(${j},-1)" aria-label="위로">↑</button><button onclick="move(${j},1)" aria-label="아래로">↓</button></div>
 <small>${esc(x.note)}</small>${x.img?`<img src="${x.img}" alt="">`:''}<details ${x.open?'open':''} ontoggle="${r}.open=this.open"><summary>상세·편집</summary>${f('n','이름')}${f('time','시간','time')}${f('note','설명')}${f('addr','주소')}${f('gps','GPS')}<button onclick="here(${day},${j})">현재 위치 저장</button>${f('fee','입장료·예상비(원)','number')}${f('book','예약 여부·번호')}<small>사진</small>${photo(r+'.img=u')}<button onclick="drop(this,S.plan[${day}],${j})">일정 삭제</button></details>${find(place(x,day),'지도')}${route('',place(x,day),'transit','길찾기')}</div>`}).join('')+`<div class="row"><input id="np" class="g" placeholder="새 일정"><button class="p" onclick="addPlan($('np').value.trim())">추가</button></div><h2>${c} 추천 장소</h2>`+REC[c].map(x=>`<div class="box row"><div class="g">${x[0]}<br><small>${x[1]}</small></div>${find(x[0]+' '+c,'사진·지도')}<button onclick="addPlan('${x[0]}')">일정에 추가</button></div>`).join('')},
 money(){const names=S.people.split(',').map(s=>s.trim()).filter(Boolean),each=spent()/(names.length||1);return rateBox()+`<div class="box">${inp('동행자(쉼표로 구분)',S.people,"set(S,'people',this.value);draw()")}<div class="row"><input id="a" class="g" type="number" inputmode="decimal" placeholder="금액"><select id="c"><option>€</option><option>원</option></select></div><div class="row"><select id="k">${Object.keys(CATS).map(x=>`<option>${x}</option>`).join('')}</select><select id="p"><option>카드</option><option>현금</option></select><select id="w">${names.map(x=>`<option>${esc(x)}</option>`).join('')}</select></div><input id="t" placeholder="내용">${days()}<div><small>영수증 사진</small><input id="f" type="file" accept="image/*"></div><button class="p" onclick="addEx()">지출 추가</button></div>
@@ -75,11 +122,11 @@ money(){const names=S.people.split(',').map(s=>s.trim()).filter(Boolean),each=sp
 <h2>정산 (똑같이 나누기)</h2><div class="box">카드 ${won(S.ex.filter(e=>e.p=='카드').reduce((a,e)=>a+e.w,0))}, 현금 ${won(S.ex.filter(e=>e.p=='현금').reduce((a,e)=>a+e.w,0))}${names.map(n=>{const paid=S.ex.filter(e=>e.who==n).reduce((a,e)=>a+e.w,0);return`<div>${esc(n)}: 낸 돈 ${won(paid)}, ${paid>=each?'받을':'보낼'} 돈 ${won(Math.abs(paid-each))}</div>`}).join('')}</div>`+S.ex.map((e,i)=>`<div class="box"><div class="row"><span class="g">${esc(e.d)} ${esc(e.k)} ${esc(e.t)}<br><small>${esc(e.who)} ${esc(e.p)} ${e.c=='€'?'€'+e.a:''}</small></span><b>${won(e.w)}</b><button onclick="drop(this,S.ex,${i})">삭제</button></div>${e.img?`<details><summary>영수증</summary><img src="${e.img}" alt="영수증"></details>`:''}</div>`).reverse().join('')},
 map(){const a=S.plan[day],c=CITY[day],h=S.stay[c]||'',s=a.map(x=>place(x,day));return days()+`<div class="box"><b>하루 동선</b><br>${s.length>1?['walking','driving'].map((m,i)=>route(s[0],s.at(-1),m,i?'자동차 경로':'도보 경로',s.slice(1,-1).join('|'))).join(''):'<small>일정이 2개 이상이면 경로가 열립니다.</small>'}</div>`+a.map((x,j)=>`<div class="box">${j+1}. ${esc(x.n)} <small>${x.fee?won(+x.fee):''}</small><br>${find(s[j],'위치')}${route(h,s[j],'walking',h?'숙소에서 도보':'현 위치에서 도보')}${route(h,s[j],'driving','자동차')}</div>`).join('')+`<div class="box"><b>내 주변 검색</b><br>${['식당','마트','주차장','주유소','관광지'].map(q=>find(q+' near me',q)).join('')}<br><b>${c} 검색</b><br>${['식당','마트','주차장','주유소'].map(q=>find(c+' '+q,q)).join('')}</div><small>지도와 소요 시간은 Google 지도에서 열립니다. 오프라인에서는 Google 지도 앱에 도시 지도를 미리 내려받으세요.</small>`},
 book(){return`<h2>항공·기차</h2><textarea rows="7" onchange="set(S,'flight',this.value)">${esc(S.flight)}</textarea><h2>숙소</h2>`+Object.keys(GEO).map(c=>`<div class="box"><b>${c}</b>${inp('숙소명·주소',S.stay[c]||'',`set(S.stay,'${c}',this.value)`)}${inp('예약번호·체크인',S.stay[c+'b']||'',`set(S.stay,'${c}b',this.value)`)}</div>`).join('')},
-talk(){return`<div class="box"><textarea id="tx" rows="3" placeholder="번역할 한국어"></textarea>${['pt','es'].map((l,i)=>`<button onclick="open('https://translate.google.com/?sl=ko&tl=${l}&text='+encodeURIComponent($('tx').value))">${i?'스페인어':'포르투갈어'}로 번역</button>`).join(' ')}</div>`+TALK.map(t=>`<div class="box"><b>${t[0]}</b><br>🇵🇹 ${t[1]}<br>🇪🇸 ${t[2]}</div>`).join('')},
+talk(){return phrases(ES,'es-ES')+`<details><summary>포르투갈어 기본 (리스본·포르투)</summary>${phrases(PT,'pt-PT')}</details>`},
 info(){return rateBox()+`<div class="box row"><input id="eur" type="number" placeholder="유로 입력" oninput="$('krw').textContent=won(this.value*S.rate)"><b id="krw"></b></div>`+Object.keys(GEO).map(c=>`<div class="box"><b>${c} 주간 예보</b>${wx(c)}${find(c+' 대중교통 역','교통')}</div>`).join('')+`<h2>긴급 연락</h2><div class="box">${link('tel:112','112 경찰·구급')}<br>${link('tel:+82232100404','영사콜센터 +82-2-3210-0404')}<br>${link('https://www.0404.go.kr','대사관 연락처 확인(해외안전여행)')}<textarea rows="3" placeholder="대사관·보험사·카드사 번호를 적어 두세요" onchange="set(S,'contacts',this.value)">${esc(S.contacts)}</textarea></div>`},
 memo(){const p=S.pics[day]||(S.pics[day]=[]);return days()+`<textarea rows="5" placeholder="오늘의 기록" onchange="set(S.memo,day,this.value)">${esc(S.memo[day])}</textarea>${photo('(S.pics[day]||=[]).push(u)')}`+p.map((u,j)=>`<div class="box"><img src="${u}" alt="여행 사진"><button onclick="drop(this,S.pics[day],${j})">삭제</button></div>`).join('')+`<button class="p" onclick="go('report')">여행 종료 보고서 보기</button>`},
 report(){return`<h2>총비용 ${won(spent())}</h2><div class="box">${Object.keys(CATS).map(k=>`<div>${k} ${won(spent(k))}</div>`).join('')}</div>`+DATES.map((d,i)=>`<div class="box"><b>${d.replace('-','/')} ${CITY[i]}</b><div>방문: ${S.plan[i].filter(x=>x.done).map(x=>esc(x.n)).join(', ')||'체크한 곳 없음'}</div><div style="white-space:pre-line">${esc(S.memo[i])}</div>${(S.pics[i]||[]).map(u=>`<img src="${u}" alt="">`).join('')}</div>`).join('')+`<button onclick="print()">인쇄·PDF 저장</button>`},
-prep(){return`<h2>준비 체크리스트</h2>`+CHECK.map(c=>`<label class="box row"><input type="checkbox" ${S.check[c]?'checked':''} onchange="set(S.check,'${c}',this.checked)">${c}</label>`).join('')+`<h2>오프라인</h2><div class="box">${navigator.serviceWorker?.controller?'앱 화면이 저장되어 오프라인에서 열립니다.':'아직 오프라인 저장 전입니다. 웹 호스팅 주소에서 한 번 더 새로고침하세요.'}<br><small>일정·경비·회화는 오프라인 가능, 지도·번역·새 환율은 인터넷 필요</small></div><h2>공유·백업</h2><div class="box"><button onclick="share()">일정·경비 공유</button> <button onclick="backup()">백업 파일 저장</button><div><small>백업 파일 불러오기(동행자 파일 포함, 현재 내용을 덮어씀)</small><input type="file" accept=".json" onchange="restore(this.files[0])"></div></div>`}};
+prep(){return`<h2>준비 체크리스트</h2>`+CHECK.map(c=>`<label class="box row"><input type="checkbox" ${S.check[c]?'checked':''} onchange="set(S.check,'${c}',this.checked)">${c}</label>`).join('')+`<h2>오프라인</h2><div class="box">${navigator.serviceWorker?.controller?'앱 화면이 저장되어 오프라인에서 열립니다.':'아직 오프라인 저장 전입니다. 웹 호스팅 주소에서 한 번 더 새로고침하세요.'}<br><small>일정·경비·회화는 오프라인 가능, 지도·음성 듣기 일부·새 환율은 인터넷 필요</small></div><h2>공유·백업</h2><div class="box"><button onclick="share()">일정·경비 공유</button> <button onclick="backup()">백업 파일 저장</button><div><small>백업 파일 불러오기(동행자 파일 포함, 현재 내용을 덮어씀)</small><input type="file" accept=".json" onchange="restore(this.files[0])"></div></div>`}};
 function share(){const text=DATES.map((d,i)=>d+' '+CITY[i]+': '+S.plan[i].map(x=>x.n).join(', ')).join('\n')+'\n총지출 '+won(spent());(navigator.share?navigator.share({text}):navigator.clipboard.writeText(text).then(()=>{msg='복사했습니다.';draw()})).catch(()=>{})}
 function backup(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='iberia-backup.json';a.click()}
 async function restore(f){try{const o=JSON.parse(await f.text());if(!Array.isArray(o.plan)||o.plan.length!=12||!Array.isArray(o.ex))throw 0;Object.assign(S,o);save();msg='불러왔습니다.'}catch(e){msg='이 앱의 백업 파일이 아닙니다.'}draw()}
